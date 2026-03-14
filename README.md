@@ -4,22 +4,25 @@
 Cette application est une API Web ASP.NET Core pour gérer une liste de tâches ("Todo").  
 Elle inclut :
 - CRUD complet pour les Todo
-- Sécurisation avec JWT et rôles (Admin/User)
-- Publication via GitLab CI/CD et Docker
+- Sécurisation avec JWT et rôles (Admin)
+- Publication via GitLab CI/CD
 
 ## Lien du dépôt GitLab
 [https://gitlab.com/aminata054-group/projetaspnet](https://gitlab.com/aminata054-group/projetaspnet)
 
+## Lien du dépot GitHub
+[https://github.com/aminata054/TodoApi.git](https://github.com/aminata054/TodoApi.git)
 ## Prérequis
 - .NET 8 SDK
 - Visual Studio 2022 ou supérieur / VS Code
-- Docker (optionnel pour exécuter dans un container)
 
 ## Étapes pour exécuter l’application
 
 ### 1. Cloner le projet
 
 git clone https://gitlab.com/aminata054-group/projetaspnet.git
+ou 
+git clone https://github.com/aminata054/TodoApi.git
 cd TodoApi
 
 ### 2. Restaurer les packages NuGet
