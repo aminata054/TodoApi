@@ -1,0 +1,16 @@
+@TodoApi_HostAddress = http://localhost:7100
+
+GET {{TodoApi_HostAddress}}/weatherforecast/
+
+GET {{TodoApi_HostAddress}}/api/index/
+
+
+POST {{TodoApi_HostAddress}}/api/todoitems
+Content-Type: application/json
+
+{
+  // "name": "walk dog",
+  "isComplete": trueTodoItem
+}
+
+###
